@@ -2,7 +2,7 @@
 
 <img src="../banner.png" width="100%" alt="VIS-Development">
 
-# VIS-Development
+# VIVS-Development
 
 <sub>Official GitHub organization of <b>Vivare Studio</b></sub>
 
@@ -13,7 +13,7 @@
 ## About
 
 > [!IMPORTANT]
-> **VIS-Development** is the official GitHub organization of **Vivare Studio**.
+> **VIVS-Development** is the official GitHub organization of **Vivare Studio**.
 >
 > The studio was founded in **2026**.
 
