@@ -35,7 +35,7 @@ Projects published by the organization use the **Vivare License**, unless anothe
 
 **Co-Owners / Founders**
 
-**k.s@vivare.vkws.kz**
+**y.r@vivare.vkws.kz**
 
 **v.a@vivare.vkws.kz**
 
