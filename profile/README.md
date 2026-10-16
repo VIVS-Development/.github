@@ -54,8 +54,3 @@ https://www.tiktok.com/@vivazonex
 
 ---
 
-<div align="center">
-
-<sub>We are changing the future.</sub>
-
-</div>
