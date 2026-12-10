@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="../banner.png" width="100%" alt="VIVS-Development">
+<img src="./banner.png" width="100%" alt="VIVS-Development">
 
 # VIVS-Development
 
